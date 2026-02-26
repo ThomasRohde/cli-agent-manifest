@@ -1,4 +1,4 @@
-# CLI-MANIFEST.md — Building Agent-First CLIs
+# Agent friendly CLIs manifest — Building Agent-First CLIs
 
 Most CLIs were designed for humans reading terminals. Agents need contracts, not prose.
 
